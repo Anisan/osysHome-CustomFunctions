@@ -438,10 +438,13 @@ def mcp_validate_entity(collection: str, payload: dict, entity_id=None) -> dict:
         with session_scope() as session:
             existing = session.query(CustomFunction).filter(CustomFunction.name == name).one_or_none()
             if existing is not None:
-                return {
-                    "ok": False,
-                    "errors": [{"field": "name", "message": f"CustomFunction already exists: {name}"}],
-                }
+                warnings.append({
+                    "field": "name",
+                    "message": (
+                        f"CustomFunction already exists: {name}; "
+                        f"upsert without entity_id will update id={existing.id}"
+                    ),
+                })
 
     code = str(merged.get("code") or "")
     if code.strip():

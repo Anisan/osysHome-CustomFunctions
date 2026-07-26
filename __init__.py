@@ -23,7 +23,7 @@ class CustomFunctions(BasePlugin):
         self.description = "Reusable Python functions for object methods and automations"
         self.category = "System"
         self.system = True
-        self.version = 1
+        self.version = 2
 
     def initialization(self):
         # Registry is loaded in createApp(); no duplicate load_all here.
