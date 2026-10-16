@@ -16,8 +16,6 @@
   "Saves function code from the first tab, then runs test.": "Saves function code from the first tab, then runs test.",
   "Select a CustomFunction from the list or create a new one.": "Select a CustomFunction from the list or create a new one.",
   "Syntax error in function code: {error}": "Syntax error in function code: {error}",
-  "Test": "Test",
   "Test code is empty.": "Test code is empty.",
-  "available in all object methods after save.": "available in all object methods after save.",
-  "off": "off"
+  "available in all object methods after save.": "available in all object methods after save."
 }

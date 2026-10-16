@@ -5,7 +5,8 @@ import ast
 from flask import redirect, request, url_for
 
 from app import safe_translate as _
-from app.core.lib.execute import execute_and_capture_output
+from flask_login import current_user
+from app.core.lib.object import runCustomFunctionTest
 from app.core.main.BasePlugin import BasePlugin
 from app.core.main.CustomFunctionRegistry import custom_function_registry
 from app.core.models.CustomFunctions import CustomFunction
@@ -23,7 +24,7 @@ class CustomFunctions(BasePlugin):
         self.description = "Reusable Python functions for object methods and automations"
         self.category = "System"
         self.system = True
-        self.version = 2
+        self.version = 4
 
     def initialization(self):
         # Registry is loaded in createApp(); no duplicate load_all here.
@@ -109,17 +110,17 @@ class CustomFunctions(BasePlugin):
                             message = _('Test code is empty.')
                             message_type = 'warning'
                         else:
-                            variables = {
-                                'params': None,
-                                'logger': self.logger,
-                            }
-                            test_output, test_error = execute_and_capture_output(
-                                test_code,
-                                variables,
-                                code_filename=f'<Test:{name}>',
-                                method_context={'source': f'CustomFunction.test:{name}'},
+                            username = getattr(current_user, "username", None)
+                            if current_user.is_authenticated and username:
+                                execution_source = f"WS:{username}"
+                            else:
+                                execution_source = f"CustomFunction.test:{name}"
+                            test_output, test_success = runCustomFunctionTest(
+                                name,
+                                test_code=test_code,
+                                params=None,
+                                execution_source=execution_source,
                             )
-                            test_success = not test_error
 
             elif action == 'delete' and name:
                 with session_scope() as session:

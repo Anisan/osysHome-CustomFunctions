@@ -2,8 +2,8 @@
   "Compile error:": "Error de compilación:",
   "Custom Functions": "Funciones personalizadas",
   "CustomFunction": "Función personalizada",
-  "CustomFunction \"{name}\" already exists.": "La función personalizada \"{nombre}\" ya existe.",
-  "Delete {name}?": "¿Eliminar {nombre}?",
+  "CustomFunction \"{name}\" already exists.": "CustomFunction \"{name}\" ya existe.",
+  "Delete {name}?": "¿Eliminar {name}?",
   "Function code": "Código de función",
   "Name is required.": "El nombre es obligatorio.",
   "No CustomFunctions yet": "Aún no hay funciones personalizadas",
@@ -16,8 +16,6 @@
   "Saves function code from the first tab, then runs test.": "Guarda el código de función de la primera pestaña y luego ejecuta la prueba.",
   "Select a CustomFunction from the list or create a new one.": "Seleccione una función personalizada de la lista o cree una nueva.",
   "Syntax error in function code: {error}": "Error de sintaxis en el código de función: {error}",
-  "Test": "Prueba",
   "Test code is empty.": "El código de prueba está vacío.",
-  "available in all object methods after save.": "disponible en todos los métodos de objeto después de guardar.",
-  "off": "apagado"
+  "available in all object methods after save.": "disponible en todos los métodos de objeto después de guardar."
 }

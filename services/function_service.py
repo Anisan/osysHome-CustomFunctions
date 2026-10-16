@@ -8,7 +8,7 @@ from typing import Any, Dict, List, Optional
 
 from sqlalchemy import delete, or_
 
-from app.core.lib.execute import execute_and_capture_output
+from app.core.lib.common import runCode
 from app.core.lib.object import runCustomFunctionTest
 from app.core.main.CustomFunctionRegistry import custom_function_registry
 from app.core.models.CustomFunctions import CustomFunction
@@ -166,14 +166,8 @@ def run_test_dry(test_code: str, params=None) -> dict:
     text = str(test_code or "").strip()
     if not text:
         raise ValueError("test_code is required for dry-run")
-    variables = {"params": params, "logger": _logger}
-    output, error = execute_and_capture_output(
-        text,
-        variables,
-        code_filename="<CustomFunction:MCP dry-run>",
-        method_context={"source": "CustomFunctions.mcp"},
-    )
-    return {"ok": not error, "output": output, "error": error}
+    output, success = runCode(text, args=params, execution_source="CustomFunctions.mcp")
+    return {"ok": success, "output": output, "error": output if not success else None}
 
 
 def run_test(name: str, test_code=None, params=None) -> dict:

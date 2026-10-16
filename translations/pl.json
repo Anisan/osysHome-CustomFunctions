@@ -3,7 +3,7 @@
   "Custom Functions": "Funkcje niestandardowe",
   "CustomFunction": "Funkcja niestandardowa",
   "CustomFunction \"{name}\" already exists.": "Funkcja niestandardowa „{name}” już istnieje.",
-  "Delete {name}?": "Usunąć {imię}?",
+  "Delete {name}?": "Usunąć {name}?",
   "Function code": "Kod funkcji",
   "Name is required.": "Imię i nazwisko jest wymagane.",
   "No CustomFunctions yet": "Nie ma jeszcze żadnych funkcji niestandardowych",
@@ -16,8 +16,6 @@
   "Saves function code from the first tab, then runs test.": "Zapisuje kod funkcji z pierwszej karty, a następnie uruchamia test.",
   "Select a CustomFunction from the list or create a new one.": "Wybierz funkcję niestandardową z listy lub utwórz nową.",
   "Syntax error in function code: {error}": "Błąd składni w kodzie funkcji: {error}",
-  "Test": "Test",
   "Test code is empty.": "Kod testowy jest pusty.",
-  "available in all object methods after save.": "dostępne we wszystkich metodach obiektowych po zapisaniu.",
-  "off": "wyłączony"
+  "available in all object methods after save.": "dostępne we wszystkich metodach obiektowych po zapisaniu."
 }

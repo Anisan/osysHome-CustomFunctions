@@ -3,7 +3,7 @@
   "Custom Functions": "Funções personalizadas",
   "CustomFunction": "Função personalizada",
   "CustomFunction \"{name}\" already exists.": "CustomFunction \"{name}\" já existe.",
-  "Delete {name}?": "Excluir {nome}?",
+  "Delete {name}?": "Excluir {name}?",
   "Function code": "Código de função",
   "Name is required.": "O nome é obrigatório.",
   "No CustomFunctions yet": "Nenhuma função personalizada ainda",
@@ -16,8 +16,6 @@
   "Saves function code from the first tab, then runs test.": "Salva o código de função da primeira guia e executa test.",
   "Select a CustomFunction from the list or create a new one.": "Selecione uma CustomFunction na lista ou crie uma nova.",
   "Syntax error in function code: {error}": "Erro de sintaxe no código de função: {error}",
-  "Test": "Teste",
   "Test code is empty.": "O código de teste está vazio.",
-  "available in all object methods after save.": "disponível em todos os métodos de objeto após salvar.",
-  "off": "desligado"
+  "available in all object methods after save.": "disponível em todos os métodos de objeto após salvar."
 }
